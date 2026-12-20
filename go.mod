@@ -1,6 +1,6 @@
 module github.com/kangaechu/radiorenamer
 
-go 1.26.4
+go 1.27.5
 
 require github.com/yyoshiki41/go-radiko v0.9.0
 
